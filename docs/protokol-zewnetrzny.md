@@ -1,0 +1,19 @@
+# Protokół przeniesienia DO-T na dwa obce stanowiska
+
+Wersja 1 z 11 grudnia 2026. Rejestrujemy reguły przed oceną wyników. Osiem wejść modelu hydraulicznego UCI nie ma odpowiedników w drugim laboratorium. Sprawdzamy przenośność mechanizmu potwierdzania i osobnego kanału rozpoznawania przecieku, ponownie ucząc modele na źródłowej topologii Teksasu. Oryginalny C16C UCI ma osobną ścieżkę odtworzenia.
+
+## Sieć wodna, eksperyment Aghashahi, Sela i Banks
+
+Jednostka to jedna konfiguracja topologii, uszkodzenia i poboru wody z czterema przebiegami P1, P2, A1 i A2. Parowanie według scenariusza i czasu podanego przez dostawcę. Nie zakładamy niezależności błędów ani dokładnej synchronizacji zegarów między urządzeniami. Nie dzielimy pliku na uczące i testowe okna. Dwa zewnętrzne foldy zamieniają role całych topologii BR i LO. W topologii uczącej trzy stałe warunki przepływu uczą modele, a warunek przejściowy służy wyłącznie do kalibracji progu. Nie stosujemy międzytopologicznego dostrajania. Prawda o przecieku pochodzi od autorów stanowiska.
+
+Każdy kanał sprowadzamy do RMS w przedziałach 0,1 s według czasu pliku. Okna to [0,12) i [12,24) s. W oryginalnym kodzie Confirmation dwie pozycje pomocnicze przyjmują A1 i A2, a trzecia ma stałą wartość zero. Wyklucza to wprowadzenie fikcyjnego niezależnego pomiaru. Osobno dopasowujemy Confirmation.fit do oryginalnych, niezaburzonych okien w każdej fazie. W pierwszej fazie wybieramy ciśnienie o największej bezwzględnej reszcie po korekcie obciążenia względem jego progu. Przekroczenie progu zamawia drugie okno. Ostateczne wskazanie pochodzi z oryginalnego Confirmation.decide. Przeciek ocenia las ExtraTrees (96 drzew, min. 2 na liść, max_features=0.8, ziarno 715), wyłącznie ze statystyk A1 i A2 w pierwszym oknie. Porównujemy także stałą decyzję „przeciek”, wynik pierwszego okna i koszt potwierdzenia.
+
+Główny panel ma jeden przypadek na konfigurację, zbalansowany cyklicznie pomiędzy brak dodatkowego błędu, P1 i P2 po przetasowaniu w każdej warstwie topologia × przeciek. W panelu sparowanym każda konfiguracja ma kontrolę i osiem trwałych mnożników pojedynczego kanału (±5% i ±10% na P1 i P2). Ziarno 16122026. Wejście predyktora zawiera jedynie pomiary. Losowy identyfikator prezentacji jest transportowany na zewnątrz predyktora. Klucz, wielkość i miejsce zaburzenia oraz nazwa pliku pozostają u oceniającego. Zapisujemy i haszujemy przewidywania przed połączeniem z kluczem. Raportujemy liczebności, FPR, czułość, atrybucję, pełną diagnozę, nierozstrzygnięcia i zapotrzebowanie na drugie okno, także według topologii. Niedostępny mianownik ma wartość null. Cel porównawczy to FPR ≤3% i prawidłowe wskazanie czujnika i przecieku we wszystkich dodatnich przypadkach łącznych, osobno dla każdego czujnika. Zaliczenie próby obserwacyjnej wymaga obecności obu klas czujnika z przeciekiem.
+
+## Badanie spadku ciśnienia, Uniwersytet w Żylinie
+
+Używamy wszystkich pięciu par gazów z arkusza i dwóch kolumn ciśnień odpowiadających kapilarom o długości 20 i 100 mm. Z góry przewidujemy większy spadek ciśnienia na krótszej kapilarze osobno w przedziałach 0–450 i 450–900 s. Wynikiem jest liczba gazów, dla których oba przedziały wskazują ten sam oczekiwany porządek. Remis oznacza nierozstrzygnięcie i nie zalicza hipotezy. Ten eksperyment sprawdza utrzymanie kierunku fizycznego skutku. Dostępny arkusz zawiera tylko dwie konfiguracje z defektem. Brak bazowego przebiegu bez defektu oraz brak dwóch czujników tej samej próby uniemożliwiają tutaj pomiar FPR i atrybucji.
+
+## Reguła publikacji
+
+Publikujemy pełne liczniki także po niezaliczeniu. Warianty jednego nagrania, dwa okna jednego profilu, dwa archiwa jednego laboratorium oraz dwa foldy tego samego stanowiska nie zwiększają liczby niezależnych źródeł. Fizyczna zmiana nastawy przetwornika z osobnym świadectwem wzorcowania wymaga następnego eksperymentu sprzętowego.
