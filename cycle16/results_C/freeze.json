@@ -1,0 +1,39 @@
+{
+  "code": {
+    "observer16c.py": "c0144ea3ed9d330166484b60148979fd521caeb572c8e3194efe3e871ddf66ce",
+    "worker_c.py": "f033f103a4fbcfc8a0077b97077884e8f4201e6e7f00462e8c913de293a849bc",
+    "observer16b.py": "8c9ab6c888d07fea87f2bb39b7cc5b085d20f936464d7a79009494c1d32b410b",
+    "worker_b.py": "f13c9edf30632129f71677d86d782c10b7252eb1df89f90b4cbfc9364d5ecb1f",
+    "observer.py": "a9e7e100b03c8f1f7d07ee617d710fe43d6e7911b1f71a2f3b3ee3824c9f7fb1",
+    "data_io.py": "d044e882c231a6379c27c9376ec7d9c8dd05b6039a28112719461d86b994eae8",
+    "observer14.py": "95c49c87b0b86e1212093275f7846fa12e867e3c38e2fcc1a4b66a6989cc3e4f",
+    "observer15.py": "5c727293e447f1c70f7238dc8647a7100de5fd55d9f2718e46a44e43ecf2df93",
+    "observer16.py": "09adf7113971eda01e37f8f51b92655daaed6e2ffdd47edaada344f6ff40d9ea",
+    "worker.py": "0cd44da13fdacad95817c027f4aef82b4af389ad592dee417c99713fd79e2ff1",
+    "extra.py": "4a32da12923bd3f211818897afc57881742be26b7a2e1c671d97f24026360acd",
+    "late.py": "29b302bd800f91cd0b04edee86635e709b994907c9a98df6956c871147e72ae5",
+    "measurements.py": "c17071afc5279220916522d22b6f0740aad2978ca4771f597b7477a8fac039a3",
+    "trials.py": "56d48f783c4560fe5c7df1cd95103bb1cf2b8b470ae115bac2864257eef32229",
+    "run_c.py": "5108d4b3f81e5e74362b39f69d28babe31bf4638d9a9c488d3cec020165beb70",
+    "score.py": "f2f0237651f4e103b8a2c1ec80b871b3a8ff6de4e94e438947f9a887f02dc198",
+    "PROTOKOL_C.md": "9c6431a65ae94e276d0abe1678944853dbe8e62ae6abe07b4db79e332d8856d6"
+  },
+  "archive": "24128aad2ee45eea7e6b63ebbd9992cdf25d0483a2cebefbfc13bc69079af1f2",
+  "baseline": {
+    "C15": "4c734d6465fc37b0473faacfac233985c4592e3ff3770e1386dc9d0876f7d442",
+    "trees_ABC": "5e412b4eea174a9f65899ff6642dccf36cd0759b8f644dd3614db79a6a8883f6"
+  },
+  "candidate": "70d82d87a8258757ee0e08a27176be688c44cc940fc6c5471e14ef457b4cc264",
+  "candidate_B": "7715c12d9fab8160756c0431ac8bb9000366da368d5eddfefed7905f64fcf38c",
+  "primary": "C16C",
+  "blind_assignment_generated": false,
+  "roles": {
+    "train": 1207,
+    "tune": 180
+  },
+  "thresholds": [
+    0.002995508979798479,
+    0.002995508979798479,
+    0.002995508979798479
+  ]
+}

@@ -1,0 +1,401 @@
+id,panel,layout,record,sensor,gain,leak
+0,paired,BR,BR_LC_Transient,2,-0.05,1
+1,paired,LO,LO_LC_ND,2,-0.05,1
+2,paired,BR,BR_OL_ND,0,0.0,1
+3,paired,BR,BR_GL_0.18 LPS,2,0.05,1
+4,primary,LO,LO_OL_0.18 LPS,0,0.0,1
+5,paired,BR,BR_GL_0.47 LPS,0,0.0,1
+6,paired,BR,BR_LC_ND,1,0.1,1
+7,paired,BR,BR_CC_ND,1,0.1,1
+8,paired,BR,BR_NL_0.47 LPS,0,0.0,0
+9,paired,LO,LO_OL_ND,0,0.0,1
+10,paired,LO,LO_GL_0.18 LPS,1,-0.1,1
+11,paired,LO,LO_LC_ND,1,0.1,1
+12,paired,BR,BR_OL_0.47 LPS,1,0.1,1
+13,paired,LO,LO_OL_Transient,1,-0.05,1
+14,paired,BR,BR_LC_0.47 LPS,1,0.05,1
+15,paired,BR,BR_GL_0.18 LPS,1,0.1,1
+16,paired,LO,LO_LC_0.47 LPS,2,-0.1,1
+17,paired,LO,LO_CC_0.47 LPS,1,-0.1,1
+18,primary,BR,BR_GL_0.47 LPS,0,0.0,1
+19,paired,BR,BR_NL_0.47 LPS,2,-0.05,0
+20,paired,BR,BR_OL_ND,1,0.05,1
+21,paired,BR,BR_LC_Transient,2,-0.1,1
+22,paired,BR,BR_NL_0.18 LPS,2,0.05,0
+23,paired,BR,BR_CC_0.47 LPS,2,-0.1,1
+24,paired,LO,LO_CC_Transient,2,0.1,1
+25,paired,BR,BR_LC_ND,2,-0.1,1
+26,paired,LO,LO_GL_ND,2,-0.1,1
+27,paired,LO,LO_LC_0.47 LPS,1,-0.05,1
+28,paired,BR,BR_LC_Transient,1,0.05,1
+29,paired,BR,BR_GL_0.47 LPS,2,0.05,1
+30,primary,BR,BR_CC_Transient,2,0.1,1
+31,paired,LO,LO_OL_0.18 LPS,0,0.0,1
+32,paired,BR,BR_CC_ND,2,-0.05,1
+33,paired,BR,BR_LC_0.47 LPS,2,0.1,1
+34,paired,LO,LO_CC_0.18 LPS,2,0.05,1
+35,paired,LO,LO_LC_0.18 LPS,1,0.1,1
+36,paired,BR,BR_NL_ND,1,-0.05,0
+37,paired,BR,BR_OL_0.18 LPS,1,-0.05,1
+38,paired,LO,LO_NL_0.18 LPS,1,-0.05,0
+39,paired,BR,BR_OL_Transient,1,-0.05,1
+40,paired,BR,BR_LC_0.18 LPS,2,-0.05,1
+41,paired,LO,LO_CC_ND,1,0.05,1
+42,paired,BR,BR_CC_0.18 LPS,1,0.1,1
+43,paired,BR,BR_NL_Transient,1,-0.05,0
+44,primary,LO,LO_NL_Transient,0,0.0,0
+45,paired,BR,BR_LC_ND,2,0.05,1
+46,primary,BR,BR_GL_0.18 LPS,2,0.1,1
+47,paired,BR,BR_OL_Transient,2,0.1,1
+48,paired,LO,LO_LC_0.18 LPS,2,0.05,1
+49,paired,LO,LO_NL_ND,2,-0.05,0
+50,paired,BR,BR_OL_0.18 LPS,2,0.05,1
+51,paired,BR,BR_LC_ND,1,-0.05,1
+52,paired,LO,LO_GL_0.18 LPS,2,0.05,1
+53,paired,LO,LO_OL_ND,2,-0.1,1
+54,paired,LO,LO_OL_0.18 LPS,1,-0.1,1
+55,paired,LO,LO_NL_0.47 LPS,2,0.05,0
+56,paired,LO,LO_OL_0.47 LPS,1,-0.1,1
+57,primary,LO,LO_GL_ND,0,0.0,1
+58,paired,BR,BR_OL_ND,1,0.1,1
+59,paired,LO,LO_LC_0.47 LPS,1,-0.1,1
+60,paired,BR,BR_GL_ND,2,0.05,1
+61,primary,LO,LO_CC_0.18 LPS,2,-0.1,1
+62,paired,LO,LO_LC_ND,1,-0.1,1
+63,paired,LO,LO_GL_0.18 LPS,1,0.1,1
+64,paired,LO,LO_LC_0.18 LPS,2,-0.05,1
+65,paired,LO,LO_GL_ND,1,-0.1,1
+66,paired,BR,BR_LC_0.18 LPS,1,0.05,1
+67,primary,LO,LO_CC_0.47 LPS,0,0.0,1
+68,paired,LO,LO_OL_0.47 LPS,2,-0.1,1
+69,paired,BR,BR_CC_ND,1,-0.1,1
+70,paired,LO,LO_OL_0.47 LPS,1,0.05,1
+71,paired,BR,BR_GL_0.47 LPS,2,-0.05,1
+72,paired,LO,LO_NL_0.18 LPS,1,-0.1,0
+73,paired,LO,LO_OL_Transient,1,-0.1,1
+74,paired,BR,BR_GL_Transient,1,-0.05,1
+75,paired,BR,BR_GL_Transient,1,-0.1,1
+76,paired,LO,LO_GL_ND,1,-0.05,1
+77,paired,LO,LO_CC_ND,2,0.1,1
+78,paired,LO,LO_GL_ND,2,0.1,1
+79,paired,BR,BR_CC_0.18 LPS,1,-0.1,1
+80,paired,BR,BR_OL_0.47 LPS,2,-0.05,1
+81,primary,BR,BR_GL_ND,0,0.0,1
+82,primary,BR,BR_NL_ND,1,0.1,0
+83,paired,BR,BR_LC_ND,2,0.1,1
+84,paired,BR,BR_LC_Transient,0,0.0,1
+85,paired,LO,LO_LC_0.47 LPS,1,0.1,1
+86,paired,LO,LO_NL_Transient,2,0.05,0
+87,paired,BR,BR_LC_Transient,1,-0.1,1
+88,paired,LO,LO_OL_0.18 LPS,2,0.05,1
+89,paired,LO,LO_GL_ND,1,0.05,1
+90,paired,BR,BR_CC_0.47 LPS,1,-0.05,1
+91,paired,LO,LO_LC_ND,1,0.05,1
+92,paired,LO,LO_OL_0.18 LPS,2,-0.05,1
+93,paired,LO,LO_OL_0.18 LPS,2,0.1,1
+94,paired,LO,LO_LC_Transient,0,0.0,1
+95,primary,BR,BR_NL_0.47 LPS,0,0.0,0
+96,paired,LO,LO_NL_0.18 LPS,0,0.0,0
+97,primary,LO,LO_LC_0.18 LPS,2,-0.05,1
+98,paired,LO,LO_GL_ND,0,0.0,1
+99,paired,LO,LO_NL_ND,2,-0.1,0
+100,paired,LO,LO_LC_Transient,1,-0.05,1
+101,paired,BR,BR_LC_0.47 LPS,1,-0.05,1
+102,paired,LO,LO_GL_Transient,2,0.05,1
+103,primary,BR,BR_GL_Transient,1,0.1,1
+104,paired,LO,LO_NL_0.18 LPS,2,0.1,0
+105,paired,LO,LO_OL_0.18 LPS,1,-0.05,1
+106,paired,LO,LO_CC_ND,2,0.05,1
+107,paired,BR,BR_CC_0.18 LPS,0,0.0,1
+108,paired,LO,LO_LC_ND,1,-0.05,1
+109,paired,LO,LO_NL_Transient,0,0.0,0
+110,paired,BR,BR_CC_0.47 LPS,1,-0.1,1
+111,paired,BR,BR_OL_0.47 LPS,2,0.1,1
+112,paired,LO,LO_NL_Transient,1,-0.05,0
+113,paired,BR,BR_GL_0.47 LPS,1,0.05,1
+114,paired,LO,LO_GL_0.47 LPS,2,-0.1,1
+115,paired,LO,LO_NL_0.18 LPS,1,0.05,0
+116,primary,BR,BR_CC_0.18 LPS,1,0.1,1
+117,paired,BR,BR_GL_0.18 LPS,1,0.05,1
+118,paired,LO,LO_OL_Transient,1,0.1,1
+119,paired,BR,BR_GL_ND,1,0.1,1
+120,paired,LO,LO_GL_Transient,2,-0.05,1
+121,paired,BR,BR_OL_Transient,2,0.05,1
+122,paired,LO,LO_LC_0.47 LPS,2,0.1,1
+123,paired,BR,BR_NL_ND,2,0.05,0
+124,paired,LO,LO_CC_0.47 LPS,0,0.0,1
+125,paired,LO,LO_CC_0.18 LPS,0,0.0,1
+126,paired,LO,LO_CC_0.47 LPS,2,0.1,1
+127,paired,LO,LO_LC_Transient,1,-0.1,1
+128,paired,LO,LO_GL_Transient,1,-0.1,1
+129,paired,LO,LO_OL_ND,1,0.1,1
+130,paired,LO,LO_NL_0.47 LPS,2,-0.05,0
+131,paired,BR,BR_NL_ND,2,-0.1,0
+132,paired,BR,BR_LC_0.18 LPS,2,0.05,1
+133,paired,LO,LO_NL_0.47 LPS,1,-0.1,0
+134,paired,BR,BR_CC_Transient,1,-0.1,1
+135,paired,LO,LO_NL_ND,2,0.1,0
+136,paired,BR,BR_NL_0.47 LPS,2,0.05,0
+137,paired,BR,BR_OL_ND,1,-0.1,1
+138,paired,LO,LO_OL_0.47 LPS,0,0.0,1
+139,paired,LO,LO_OL_ND,2,0.1,1
+140,paired,BR,BR_OL_0.18 LPS,2,0.1,1
+141,paired,LO,LO_CC_0.18 LPS,1,0.1,1
+142,paired,LO,LO_CC_Transient,0,0.0,1
+143,paired,BR,BR_CC_Transient,1,0.05,1
+144,paired,BR,BR_CC_0.18 LPS,2,0.1,1
+145,paired,LO,LO_LC_0.18 LPS,1,-0.1,1
+146,paired,LO,LO_LC_0.47 LPS,1,0.05,1
+147,primary,LO,LO_GL_Transient,2,-0.05,1
+148,paired,BR,BR_NL_0.47 LPS,2,-0.1,0
+149,paired,BR,BR_CC_ND,0,0.0,1
+150,paired,BR,BR_CC_Transient,0,0.0,1
+151,paired,LO,LO_LC_Transient,1,0.1,1
+152,paired,BR,BR_CC_0.47 LPS,2,-0.05,1
+153,paired,BR,BR_GL_0.47 LPS,1,-0.05,1
+154,paired,LO,LO_OL_ND,1,-0.05,1
+155,paired,LO,LO_LC_ND,2,-0.1,1
+156,paired,LO,LO_CC_ND,2,-0.1,1
+157,paired,LO,LO_LC_0.47 LPS,0,0.0,1
+158,paired,LO,LO_NL_Transient,2,0.1,0
+159,primary,LO,LO_OL_Transient,0,0.0,1
+160,paired,BR,BR_LC_0.47 LPS,2,0.05,1
+161,paired,BR,BR_NL_0.47 LPS,2,0.1,0
+162,paired,BR,BR_NL_Transient,1,0.1,0
+163,paired,LO,LO_NL_ND,1,0.05,0
+164,paired,LO,LO_NL_ND,2,0.05,0
+165,paired,BR,BR_OL_ND,2,0.1,1
+166,paired,BR,BR_NL_0.18 LPS,0,0.0,0
+167,paired,LO,LO_LC_ND,0,0.0,1
+168,paired,LO,LO_LC_0.18 LPS,0,0.0,1
+169,paired,BR,BR_GL_0.18 LPS,0,0.0,1
+170,paired,LO,LO_CC_0.18 LPS,2,-0.1,1
+171,paired,BR,BR_NL_ND,2,0.1,0
+172,paired,BR,BR_NL_ND,1,-0.1,0
+173,paired,LO,LO_GL_0.47 LPS,1,0.1,1
+174,paired,BR,BR_CC_ND,2,-0.1,1
+175,paired,BR,BR_GL_ND,0,0.0,1
+176,paired,LO,LO_GL_0.47 LPS,1,-0.05,1
+177,paired,LO,LO_LC_Transient,1,0.05,1
+178,paired,LO,LO_NL_0.47 LPS,1,-0.05,0
+179,paired,LO,LO_LC_0.18 LPS,2,0.1,1
+180,paired,BR,BR_GL_Transient,2,0.1,1
+181,paired,BR,BR_OL_ND,2,0.05,1
+182,paired,LO,LO_LC_0.47 LPS,2,-0.05,1
+183,paired,BR,BR_OL_Transient,1,-0.1,1
+184,paired,BR,BR_CC_0.18 LPS,1,0.05,1
+185,paired,BR,BR_OL_Transient,2,-0.1,1
+186,paired,BR,BR_GL_0.47 LPS,2,0.1,1
+187,paired,LO,LO_GL_Transient,2,0.1,1
+188,paired,BR,BR_CC_0.18 LPS,2,-0.1,1
+189,paired,BR,BR_OL_0.18 LPS,1,0.05,1
+190,primary,BR,BR_LC_Transient,0,0.0,1
+191,paired,BR,BR_GL_ND,2,0.1,1
+192,paired,BR,BR_LC_0.18 LPS,1,0.1,1
+193,paired,LO,LO_GL_ND,1,0.1,1
+194,paired,LO,LO_GL_Transient,0,0.0,1
+195,paired,LO,LO_CC_Transient,1,-0.05,1
+196,primary,BR,BR_OL_ND,2,0.1,1
+197,paired,BR,BR_NL_Transient,2,-0.05,0
+198,paired,BR,BR_NL_ND,1,0.1,0
+199,paired,LO,LO_LC_Transient,2,-0.05,1
+200,paired,BR,BR_NL_0.18 LPS,2,0.1,0
+201,primary,LO,LO_GL_0.18 LPS,1,0.05,1
+202,paired,BR,BR_CC_ND,2,0.05,1
+203,paired,LO,LO_OL_Transient,2,-0.05,1
+204,paired,BR,BR_LC_0.18 LPS,1,-0.05,1
+205,paired,BR,BR_LC_0.18 LPS,0,0.0,1
+206,paired,LO,LO_NL_ND,1,-0.1,0
+207,paired,LO,LO_CC_Transient,2,-0.1,1
+208,paired,BR,BR_GL_Transient,2,0.05,1
+209,paired,LO,LO_GL_0.47 LPS,1,0.05,1
+210,paired,LO,LO_LC_ND,2,0.1,1
+211,paired,BR,BR_GL_Transient,0,0.0,1
+212,paired,LO,LO_CC_Transient,2,-0.05,1
+213,paired,BR,BR_NL_Transient,1,-0.1,0
+214,paired,LO,LO_CC_Transient,2,0.05,1
+215,paired,BR,BR_GL_Transient,1,0.05,1
+216,paired,BR,BR_NL_0.47 LPS,1,0.05,0
+217,paired,BR,BR_GL_0.47 LPS,1,-0.1,1
+218,paired,LO,LO_OL_0.47 LPS,2,0.05,1
+219,paired,BR,BR_OL_0.47 LPS,1,-0.05,1
+220,paired,BR,BR_CC_0.18 LPS,1,-0.05,1
+221,primary,BR,BR_OL_Transient,0,0.0,1
+222,paired,LO,LO_GL_0.47 LPS,2,-0.05,1
+223,paired,BR,BR_NL_ND,1,0.05,0
+224,paired,LO,LO_CC_Transient,1,0.1,1
+225,paired,BR,BR_NL_0.18 LPS,1,0.1,0
+226,paired,LO,LO_GL_0.47 LPS,0,0.0,1
+227,paired,BR,BR_NL_Transient,1,0.05,0
+228,paired,LO,LO_GL_Transient,1,0.05,1
+229,paired,BR,BR_NL_Transient,2,-0.1,0
+230,paired,BR,BR_CC_Transient,1,-0.05,1
+231,paired,LO,LO_CC_ND,1,0.1,1
+232,paired,BR,BR_LC_0.47 LPS,2,-0.05,1
+233,paired,LO,LO_OL_0.47 LPS,1,-0.05,1
+234,paired,LO,LO_NL_0.18 LPS,2,-0.1,0
+235,primary,BR,BR_CC_0.47 LPS,2,0.05,1
+236,paired,BR,BR_GL_ND,1,-0.05,1
+237,paired,BR,BR_NL_Transient,0,0.0,0
+238,paired,BR,BR_OL_0.47 LPS,2,-0.1,1
+239,primary,LO,LO_LC_0.47 LPS,0,0.0,1
+240,paired,BR,BR_NL_Transient,2,0.1,0
+241,paired,BR,BR_GL_0.47 LPS,2,-0.1,1
+242,paired,BR,BR_NL_0.18 LPS,1,-0.1,0
+243,paired,BR,BR_OL_0.18 LPS,1,-0.1,1
+244,paired,LO,LO_CC_0.18 LPS,1,-0.05,1
+245,paired,BR,BR_CC_ND,1,0.05,1
+246,paired,BR,BR_CC_0.47 LPS,2,0.1,1
+247,paired,BR,BR_NL_Transient,2,0.05,0
+248,paired,BR,BR_LC_Transient,1,-0.05,1
+249,primary,LO,LO_LC_Transient,0,0.0,1
+250,primary,BR,BR_LC_0.18 LPS,0,0.0,1
+251,paired,LO,LO_OL_ND,2,0.05,1
+252,paired,BR,BR_NL_0.47 LPS,1,-0.05,0
+253,paired,LO,LO_LC_0.18 LPS,1,0.05,1
+254,paired,BR,BR_OL_ND,1,-0.05,1
+255,paired,LO,LO_NL_Transient,1,-0.1,0
+256,paired,BR,BR_OL_0.18 LPS,2,-0.05,1
+257,paired,BR,BR_NL_0.18 LPS,2,-0.05,0
+258,paired,BR,BR_GL_0.18 LPS,1,-0.05,1
+259,paired,LO,LO_CC_0.47 LPS,2,-0.05,1
+260,paired,LO,LO_OL_ND,2,-0.05,1
+261,paired,BR,BR_CC_0.47 LPS,1,0.05,1
+262,paired,BR,BR_LC_0.18 LPS,2,-0.1,1
+263,paired,LO,LO_LC_ND,2,0.05,1
+264,primary,LO,LO_OL_0.47 LPS,1,0.05,1
+265,paired,LO,LO_CC_ND,1,-0.1,1
+266,paired,BR,BR_CC_ND,2,0.1,1
+267,paired,BR,BR_OL_0.47 LPS,1,0.05,1
+268,paired,LO,LO_OL_0.18 LPS,1,0.1,1
+269,paired,BR,BR_LC_0.18 LPS,1,-0.1,1
+270,paired,LO,LO_OL_Transient,0,0.0,1
+271,paired,BR,BR_LC_Transient,2,0.05,1
+272,paired,LO,LO_OL_ND,1,0.05,1
+273,paired,LO,LO_NL_0.47 LPS,2,-0.1,0
+274,paired,LO,LO_NL_0.47 LPS,0,0.0,0
+275,paired,LO,LO_OL_0.18 LPS,2,-0.1,1
+276,paired,LO,LO_GL_0.18 LPS,2,-0.1,1
+277,paired,BR,BR_CC_0.18 LPS,2,-0.05,1
+278,paired,BR,BR_GL_0.47 LPS,1,0.1,1
+279,paired,BR,BR_GL_Transient,2,-0.1,1
+280,paired,BR,BR_CC_ND,1,-0.05,1
+281,paired,LO,LO_LC_0.18 LPS,1,-0.05,1
+282,paired,BR,BR_CC_Transient,2,-0.05,1
+283,paired,LO,LO_LC_Transient,2,-0.1,1
+284,primary,LO,LO_OL_ND,1,-0.1,1
+285,paired,LO,LO_GL_Transient,1,-0.05,1
+286,paired,BR,BR_CC_0.47 LPS,0,0.0,1
+287,paired,BR,BR_NL_0.47 LPS,1,0.1,0
+288,paired,BR,BR_LC_0.47 LPS,0,0.0,1
+289,paired,LO,LO_OL_0.47 LPS,1,0.1,1
+290,paired,BR,BR_LC_ND,1,-0.1,1
+291,paired,LO,LO_LC_Transient,2,0.05,1
+292,paired,LO,LO_GL_0.18 LPS,2,0.1,1
+293,paired,LO,LO_NL_Transient,1,0.05,0
+294,paired,LO,LO_LC_0.18 LPS,2,-0.1,1
+295,paired,LO,LO_LC_Transient,2,0.1,1
+296,paired,BR,BR_OL_Transient,1,0.05,1
+297,paired,BR,BR_NL_0.18 LPS,1,0.05,0
+298,paired,BR,BR_LC_0.18 LPS,2,0.1,1
+299,paired,BR,BR_CC_0.47 LPS,2,0.05,1
+300,paired,LO,LO_OL_Transient,2,0.05,1
+301,paired,LO,LO_OL_0.18 LPS,1,0.05,1
+302,paired,BR,BR_OL_Transient,1,0.1,1
+303,paired,BR,BR_CC_0.47 LPS,1,0.1,1
+304,paired,LO,LO_LC_0.47 LPS,2,0.05,1
+305,paired,LO,LO_NL_0.47 LPS,2,0.1,0
+306,paired,BR,BR_LC_ND,1,0.05,1
+307,paired,LO,LO_CC_0.47 LPS,1,0.1,1
+308,paired,BR,BR_CC_Transient,2,-0.1,1
+309,paired,LO,LO_NL_0.47 LPS,1,0.05,0
+310,paired,BR,BR_GL_ND,1,-0.1,1
+311,paired,BR,BR_OL_Transient,2,-0.05,1
+312,paired,BR,BR_LC_Transient,2,0.1,1
+313,paired,LO,LO_GL_0.47 LPS,1,-0.1,1
+314,primary,BR,BR_LC_0.47 LPS,1,0.05,1
+315,paired,BR,BR_GL_0.18 LPS,2,0.1,1
+316,primary,LO,LO_GL_0.47 LPS,2,-0.1,1
+317,paired,LO,LO_GL_ND,2,0.05,1
+318,paired,LO,LO_GL_ND,2,-0.05,1
+319,paired,LO,LO_NL_Transient,2,-0.1,0
+320,paired,BR,BR_GL_ND,2,-0.05,1
+321,primary,LO,LO_NL_0.18 LPS,2,-0.1,0
+322,paired,BR,BR_CC_0.18 LPS,2,0.05,1
+323,paired,BR,BR_CC_Transient,2,0.1,1
+324,paired,LO,LO_GL_0.47 LPS,2,0.05,1
+325,paired,LO,LO_CC_0.47 LPS,2,0.05,1
+326,paired,BR,BR_CC_Transient,1,0.1,1
+327,paired,BR,BR_OL_ND,2,-0.05,1
+328,paired,BR,BR_LC_Transient,1,0.1,1
+329,paired,LO,LO_NL_ND,1,-0.05,0
+330,paired,LO,LO_OL_0.47 LPS,2,-0.05,1
+331,paired,BR,BR_NL_0.18 LPS,2,-0.1,0
+332,primary,LO,LO_CC_Transient,1,-0.05,1
+333,paired,BR,BR_OL_0.18 LPS,1,0.1,1
+334,paired,LO,LO_CC_0.47 LPS,1,-0.05,1
+335,primary,BR,BR_OL_0.47 LPS,1,-0.1,1
+336,paired,LO,LO_GL_0.18 LPS,1,-0.05,1
+337,paired,LO,LO_GL_0.18 LPS,0,0.0,1
+338,paired,LO,LO_CC_0.18 LPS,1,0.05,1
+339,primary,BR,BR_OL_0.18 LPS,2,-0.1,1
+340,paired,LO,LO_NL_Transient,2,-0.05,0
+341,paired,BR,BR_OL_0.18 LPS,2,-0.1,1
+342,paired,LO,LO_CC_ND,2,-0.05,1
+343,primary,LO,LO_CC_ND,1,-0.1,1
+344,paired,LO,LO_CC_0.47 LPS,1,0.05,1
+345,paired,BR,BR_GL_ND,2,-0.1,1
+346,paired,LO,LO_CC_0.18 LPS,2,-0.05,1
+347,paired,BR,BR_OL_Transient,0,0.0,1
+348,paired,BR,BR_OL_0.18 LPS,0,0.0,1
+349,paired,BR,BR_LC_0.47 LPS,1,0.1,1
+350,paired,LO,LO_CC_0.18 LPS,2,0.1,1
+351,paired,BR,BR_GL_ND,1,0.05,1
+352,paired,LO,LO_GL_Transient,2,-0.1,1
+353,paired,LO,LO_OL_ND,1,-0.1,1
+354,primary,BR,BR_LC_ND,0,0.0,1
+355,paired,BR,BR_LC_ND,0,0.0,1
+356,primary,LO,LO_LC_ND,2,-0.05,1
+357,paired,LO,LO_GL_0.18 LPS,2,-0.05,1
+358,paired,LO,LO_OL_Transient,1,0.05,1
+359,paired,LO,LO_NL_0.18 LPS,1,0.1,0
+360,paired,BR,BR_NL_0.47 LPS,1,-0.1,0
+361,paired,LO,LO_CC_Transient,1,0.05,1
+362,paired,LO,LO_OL_Transient,2,0.1,1
+363,paired,BR,BR_LC_ND,2,-0.05,1
+364,paired,BR,BR_CC_Transient,2,0.05,1
+365,paired,BR,BR_GL_0.18 LPS,1,-0.1,1
+366,paired,BR,BR_NL_ND,2,-0.05,0
+367,paired,BR,BR_OL_0.47 LPS,1,-0.1,1
+368,paired,BR,BR_NL_ND,0,0.0,0
+369,paired,BR,BR_GL_Transient,2,-0.05,1
+370,paired,LO,LO_CC_0.47 LPS,2,-0.1,1
+371,primary,LO,LO_NL_ND,1,-0.1,0
+372,paired,LO,LO_NL_Transient,1,0.1,0
+373,paired,BR,BR_GL_Transient,1,0.1,1
+374,paired,LO,LO_NL_ND,1,0.1,0
+375,paired,LO,LO_OL_Transient,2,-0.1,1
+376,paired,BR,BR_OL_ND,2,-0.1,1
+377,primary,BR,BR_NL_Transient,0,0.0,0
+378,primary,BR,BR_NL_0.18 LPS,2,0.05,0
+379,paired,BR,BR_GL_0.18 LPS,2,-0.1,1
+380,paired,LO,LO_CC_ND,1,-0.05,1
+381,paired,BR,BR_OL_0.47 LPS,0,0.0,1
+382,paired,BR,BR_LC_0.47 LPS,1,-0.1,1
+383,paired,BR,BR_NL_0.18 LPS,1,-0.05,0
+384,paired,LO,LO_NL_0.18 LPS,2,0.05,0
+385,paired,LO,LO_GL_0.47 LPS,2,0.1,1
+386,paired,LO,LO_NL_0.18 LPS,2,-0.05,0
+387,paired,LO,LO_CC_Transient,1,-0.1,1
+388,paired,BR,BR_LC_0.47 LPS,2,-0.1,1
+389,paired,LO,LO_CC_ND,0,0.0,1
+390,paired,LO,LO_GL_0.18 LPS,1,0.05,1
+391,primary,BR,BR_CC_ND,1,-0.05,1
+392,paired,LO,LO_NL_ND,0,0.0,0
+393,paired,BR,BR_GL_0.18 LPS,2,-0.05,1
+394,primary,LO,LO_NL_0.47 LPS,0,0.0,0
+395,paired,LO,LO_OL_0.47 LPS,2,0.1,1
+396,paired,BR,BR_OL_0.47 LPS,2,0.05,1
+397,paired,LO,LO_CC_0.18 LPS,1,-0.1,1
+398,paired,LO,LO_GL_Transient,1,0.1,1
+399,paired,LO,LO_NL_0.47 LPS,1,0.1,0

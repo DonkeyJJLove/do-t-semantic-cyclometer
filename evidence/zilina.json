@@ -1,0 +1,128 @@
+{
+  "sha256": "f2b34758d95a2ebb43ee4ec4630acefdc331ce8f4e6e8477bfda8b4248fda5ad",
+  "profiles": 10,
+  "gases": 5,
+  "consistent": 5,
+  "rows": [
+    {
+      "gas": "Nitorgen N2",
+      "intervals": [
+        {
+          "window_s": [
+            0,
+            450
+          ],
+          "drop_100mm_pa": 80,
+          "drop_20mm_pa": 279.99,
+          "stronger_20mm": true
+        },
+        {
+          "window_s": [
+            450,
+            900
+          ],
+          "drop_100mm_pa": 80,
+          "drop_20mm_pa": 279.99,
+          "stronger_20mm": true
+        }
+      ],
+      "both": true
+    },
+    {
+      "gas": "Air",
+      "intervals": [
+        {
+          "window_s": [
+            0,
+            450
+          ],
+          "drop_100mm_pa": 60,
+          "drop_20mm_pa": 440,
+          "stronger_20mm": true
+        },
+        {
+          "window_s": [
+            450,
+            900
+          ],
+          "drop_100mm_pa": 110,
+          "drop_20mm_pa": 380,
+          "stronger_20mm": true
+        }
+      ],
+      "both": true
+    },
+    {
+      "gas": "Argon Ar",
+      "intervals": [
+        {
+          "window_s": [
+            0,
+            450
+          ],
+          "drop_100mm_pa": 90,
+          "drop_20mm_pa": 410,
+          "stronger_20mm": true
+        },
+        {
+          "window_s": [
+            450,
+            900
+          ],
+          "drop_100mm_pa": 80,
+          "drop_20mm_pa": 380,
+          "stronger_20mm": true
+        }
+      ],
+      "both": true
+    },
+    {
+      "gas": "Carbon dioxide CO2",
+      "intervals": [
+        {
+          "window_s": [
+            0,
+            450
+          ],
+          "drop_100mm_pa": 110,
+          "drop_20mm_pa": 510,
+          "stronger_20mm": true
+        },
+        {
+          "window_s": [
+            450,
+            900
+          ],
+          "drop_100mm_pa": 120,
+          "drop_20mm_pa": 440,
+          "stronger_20mm": true
+        }
+      ],
+      "both": true
+    },
+    {
+      "gas": "Propane-butane PB",
+      "intervals": [
+        {
+          "window_s": [
+            0,
+            450
+          ],
+          "drop_100mm_pa": 170,
+          "drop_20mm_pa": 500,
+          "stronger_20mm": true
+        },
+        {
+          "window_s": [
+            450,
+            900
+          ],
+          "drop_100mm_pa": 160,
+          "drop_20mm_pa": 500.0,
+          "stronger_20mm": true
+        }
+      ],
+      "both": true
+    }
+  ]
+}

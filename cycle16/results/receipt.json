@@ -1,0 +1,19 @@
+{
+  "seed": 17690121806082700858,
+  "historical_seed": 8157795899702778975,
+  "sealed_predictions": "82930055c15ec66497f8ba19f0c24dbf8b0592e888322960ae9d93b93088073f",
+  "key": "f42e268429bba2dbf9b13381106b023ec92e8a73c780e62b74fd307eda9e063b",
+  "unique_cycles": 419,
+  "presentations": 15503,
+  "blind_inputs": [
+    "PS1",
+    "PS2",
+    "EPS1",
+    "VS1",
+    "FS2",
+    "TS1"
+  ],
+  "order_max_difference": 0.0,
+  "certification_opened": false,
+  "final_opened": false
+}

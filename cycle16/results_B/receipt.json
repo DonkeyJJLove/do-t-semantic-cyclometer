@@ -1,0 +1,22 @@
+{
+  "seed": 14606469717466936602,
+  "historical_seed": 8157795899702778975,
+  "sealed_predictions": "9e32a449ea4a5fb60e6c58d4d0cf99cfc3850ddb6a00ae196aa95938ff6046b4",
+  "key": "6c243b1e8bfdf7620cea286722979add434a796dfc41feff6a6086f9250be9f1",
+  "unique_cycles": 419,
+  "presentations": 17598,
+  "blind_inputs": [
+    "PS1",
+    "PS2",
+    "EPS1",
+    "VS1",
+    "FS2",
+    "TS1",
+    "PS3",
+    "FS1early"
+  ],
+  "repeat_A_seed": 17690121806082700858,
+  "order_max_difference": 8.881784197001252e-16,
+  "certification_opened": false,
+  "final_opened": false
+}

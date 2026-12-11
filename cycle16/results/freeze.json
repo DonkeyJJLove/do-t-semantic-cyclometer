@@ -1,0 +1,83 @@
+{
+  "code": {
+    "observer.py": "a9e7e100b03c8f1f7d07ee617d710fe43d6e7911b1f71a2f3b3ee3824c9f7fb1",
+    "data_io.py": "d044e882c231a6379c27c9376ec7d9c8dd05b6039a28112719461d86b994eae8",
+    "observer14.py": "95c49c87b0b86e1212093275f7846fa12e867e3c38e2fcc1a4b66a6989cc3e4f",
+    "observer15.py": "5c727293e447f1c70f7238dc8647a7100de5fd55d9f2718e46a44e43ecf2df93",
+    "observer16.py": "09adf7113971eda01e37f8f51b92655daaed6e2ffdd47edaada344f6ff40d9ea",
+    "worker.py": "0cd44da13fdacad95817c027f4aef82b4af389ad592dee417c99713fd79e2ff1",
+    "measurements.py": "c17071afc5279220916522d22b6f0740aad2978ca4771f597b7477a8fac039a3",
+    "trials.py": "56d48f783c4560fe5c7df1cd95103bb1cf2b8b470ae115bac2864257eef32229",
+    "run.py": "3fbf6ea9b3db0151cd93d405d22fe44efb212b6c1d3b27c257fa2f333e14ceda",
+    "score.py": "f2f0237651f4e103b8a2c1ec80b871b3a8ff6de4e94e438947f9a887f02dc198",
+    "PROTOKOL.md": "993fe83389847cb048e465e11d6d57acdb8553164d63791beb9979630ad62bed"
+  },
+  "archive": "24128aad2ee45eea7e6b63ebbd9992cdf25d0483a2cebefbfc13bc69079af1f2",
+  "baseline": {
+    "C15": "4c734d6465fc37b0473faacfac233985c4592e3ff3770e1386dc9d0876f7d442",
+    "trees_ABC": "5e412b4eea174a9f65899ff6642dccf36cd0759b8f644dd3614db79a6a8883f6"
+  },
+  "candidate": "13543b72fee52cc4d3e522b1a46c096ff90974e435886ee218698f1167c6f38c",
+  "primary": "C16",
+  "blind_assignment_generated": false,
+  "roles": [
+    {
+      "group": 0,
+      "n": 90,
+      "alarm": 0
+    },
+    {
+      "group": 1,
+      "n": 90,
+      "alarm": 0
+    },
+    {
+      "group": 2,
+      "n": 90,
+      "alarm": 0
+    },
+    {
+      "group": 3,
+      "n": 129,
+      "alarm": 0
+    },
+    {
+      "group": 4,
+      "n": 90,
+      "alarm": 0
+    },
+    {
+      "group": 5,
+      "n": 90,
+      "alarm": 2
+    },
+    {
+      "group": 6,
+      "n": 538,
+      "alarm": 0
+    },
+    {
+      "group": 7,
+      "n": 90,
+      "alarm": 0
+    },
+    {
+      "group": 8,
+      "n": 90,
+      "alarm": 0
+    },
+    {
+      "group": 9,
+      "n": 90,
+      "alarm": 0
+    }
+  ],
+  "thresholds_log_gain": {
+    "confirmed": 0.019487138397659698,
+    "unconfirmed": 0.0276556740034368,
+    "single_hypothesis_residual": [
+      0.02507989596112896,
+      0.007765041141712425
+    ]
+  }
+}

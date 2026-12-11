@@ -1,0 +1,154 @@
+{
+  "timing": {
+    "fixed5": {
+      "n": 1676,
+      "requests": 1676,
+      "mean_s": 24.0,
+      "by_source": {
+        "PS2/1": 838,
+        "PS1/1": 838
+      }
+    },
+    "witness": {
+      "n": 838,
+      "requests": 712,
+      "mean_s": 22.195704057279237,
+      "by_source": {
+        "EPS1/1": 712,
+        "EPS1/0": 126
+      }
+    },
+    "repeat_A": {
+      "n": 419,
+      "requests": 284,
+      "mean_s": 20.13365155131265,
+      "by_source": {
+        "PS2/1": 139,
+        "none/0": 135,
+        "PS1/1": 140,
+        "none/1": 5
+      }
+    },
+    "offset": {
+      "n": 1676,
+      "requests": 1676,
+      "mean_s": 24.0,
+      "by_source": {
+        "PS2/1": 838,
+        "PS1/1": 838
+      }
+    },
+    "second_only": {
+      "n": 1676,
+      "requests": 44,
+      "mean_s": 12.315035799522674,
+      "by_source": {
+        "PS2/0": 816,
+        "PS1/0": 816,
+        "PS2/1": 22,
+        "PS1/1": 22
+      }
+    },
+    "opposite": {
+      "n": 838,
+      "requests": 838,
+      "mean_s": 24.0,
+      "by_source": {
+        "both/1": 838
+      }
+    },
+    "paired": {
+      "n": 5447,
+      "requests": 5036,
+      "mean_s": 23.094547457315954,
+      "by_source": {
+        "none/0": 408,
+        "PS1/1": 2514,
+        "PS2/1": 2511,
+        "none/1": 11,
+        "PS2/0": 3
+      }
+    },
+    "repeat_B": {
+      "n": 419,
+      "requests": 284,
+      "mean_s": 20.13365155131265,
+      "by_source": {
+        "none/0": 135,
+        "PS2/1": 140,
+        "PS1/1": 139,
+        "none/1": 5
+      }
+    },
+    "first_only": {
+      "n": 1676,
+      "requests": 1676,
+      "mean_s": 24.0,
+      "by_source": {
+        "PS1/1": 838,
+        "PS2/1": 838
+      }
+    },
+    "subpercent": {
+      "n": 3352,
+      "requests": 1424,
+      "mean_s": 17.09785202863962,
+      "by_source": {
+        "PS2/0": 964,
+        "PS1/0": 964,
+        "PS1/1": 712,
+        "PS2/1": 712
+      }
+    },
+    "aux_FS1early": {
+      "n": 838,
+      "requests": 22,
+      "mean_s": 12.315035799522674,
+      "by_source": {
+        "FS1early/0": 816,
+        "FS1early/1": 22
+      }
+    },
+    "aux_PS3": {
+      "n": 838,
+      "requests": 23,
+      "mean_s": 12.329355608591886,
+      "by_source": {
+        "PS3/0": 815,
+        "PS3/1": 23
+      }
+    },
+    "historical": {
+      "n": 419,
+      "requests": 286,
+      "mean_s": 20.190930787589497,
+      "by_source": {
+        "PS2/1": 140,
+        "PS1/1": 140,
+        "none/0": 133,
+        "none/1": 6
+      }
+    },
+    "common": {
+      "n": 838,
+      "requests": 838,
+      "mean_s": 24.0,
+      "by_source": {
+        "both/1": 838
+      }
+    },
+    "primary": {
+      "n": 419,
+      "requests": 283,
+      "mean_s": 20.105011933174225,
+      "by_source": {
+        "PS2/1": 139,
+        "none/0": 136,
+        "PS1/1": 140,
+        "none/1": 4
+      }
+    }
+  },
+  "all_logged_fields_finite": true,
+  "historical_pairing_verified": true
+}

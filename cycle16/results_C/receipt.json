@@ -1,0 +1,23 @@
+{
+  "seed": 6994014136104963020,
+  "historical_seed": 8157795899702778975,
+  "sealed_predictions": "09474f7df271f7a539617271df4a9b71111f91084c242f187a156c8266ba2174",
+  "key": "cfee30b4818e2059a36d298c837ff4d36d38124329b16947dd3157b3ba6f27d7",
+  "unique_cycles": 419,
+  "presentations": 21369,
+  "blind_inputs": [
+    "PS1",
+    "PS2",
+    "EPS1",
+    "VS1",
+    "FS2",
+    "TS1",
+    "PS3",
+    "FS1early"
+  ],
+  "repeat_A_seed": 17690121806082700858,
+  "repeat_B_seed": 14606469717466936602,
+  "order_max_difference": 0.0,
+  "certification_opened": false,
+  "final_opened": false
+}

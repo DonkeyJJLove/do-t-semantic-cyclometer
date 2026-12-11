@@ -1,0 +1,299 @@
+{
+  "physical_configurations": 40,
+  "sealed": "330de90be13437d4ff98fc11a85c8bce2fb21d33cc1e3ce2190b30938a304161",
+  "key": "2457323b74634f055c67ceb5719f831345160d63f3cb7b7f74b7b15fffbd72ef",
+  "scores": {
+    "primary": {
+      "all": {
+        "n": 40,
+        "pressure_fp": [
+          6,
+          16
+        ],
+        "early_fp": [
+          6,
+          16
+        ],
+        "detection": [
+          9,
+          24
+        ],
+        "attribution": [
+          3,
+          24
+        ],
+        "leak_tp": [
+          24,
+          32
+        ],
+        "leak_fp": [
+          4,
+          8
+        ],
+        "always_leak_correct": [
+          32,
+          40
+        ],
+        "exact": [
+          9,
+          40
+        ],
+        "requested": 16,
+        "unresolved": 1,
+        "joint": {
+          "P1": [
+            2,
+            10
+          ],
+          "P2": [
+            0,
+            10
+          ]
+        },
+        "pass_observed": false
+      },
+      "BR": {
+        "n": 20,
+        "pressure_fp": [
+          0,
+          8
+        ],
+        "early_fp": [
+          0,
+          8
+        ],
+        "detection": [
+          0,
+          12
+        ],
+        "attribution": [
+          0,
+          12
+        ],
+        "leak_tp": [
+          8,
+          16
+        ],
+        "leak_fp": [
+          1,
+          4
+        ],
+        "always_leak_correct": [
+          16,
+          20
+        ],
+        "exact": [
+          5,
+          20
+        ],
+        "requested": 0,
+        "unresolved": 0,
+        "joint": {
+          "P1": [
+            0,
+            5
+          ],
+          "P2": [
+            0,
+            5
+          ]
+        },
+        "pass_observed": false
+      },
+      "LO": {
+        "n": 20,
+        "pressure_fp": [
+          6,
+          8
+        ],
+        "early_fp": [
+          6,
+          8
+        ],
+        "detection": [
+          9,
+          12
+        ],
+        "attribution": [
+          3,
+          12
+        ],
+        "leak_tp": [
+          16,
+          16
+        ],
+        "leak_fp": [
+          3,
+          4
+        ],
+        "always_leak_correct": [
+          16,
+          20
+        ],
+        "exact": [
+          4,
+          20
+        ],
+        "requested": 16,
+        "unresolved": 1,
+        "joint": {
+          "P1": [
+            2,
+            5
+          ],
+          "P2": [
+            0,
+            5
+          ]
+        },
+        "pass_observed": false
+      }
+    },
+    "paired": {
+      "all": {
+        "n": 360,
+        "pressure_fp": [
+          15,
+          40
+        ],
+        "early_fp": [
+          16,
+          40
+        ],
+        "detection": [
+          121,
+          320
+        ],
+        "attribution": [
+          55,
+          320
+        ],
+        "leak_tp": [
+          216,
+          288
+        ],
+        "leak_fp": [
+          36,
+          72
+        ],
+        "always_leak_correct": [
+          288,
+          360
+        ],
+        "exact": [
+          63,
+          360
+        ],
+        "requested": 144,
+        "unresolved": 11,
+        "joint": {
+          "P1": [
+            43,
+            128
+          ],
+          "P2": [
+            0,
+            128
+          ]
+        },
+        "pass_observed": false
+      },
+      "BR": {
+        "n": 180,
+        "pressure_fp": [
+          0,
+          20
+        ],
+        "early_fp": [
+          0,
+          20
+        ],
+        "detection": [
+          0,
+          160
+        ],
+        "attribution": [
+          0,
+          160
+        ],
+        "leak_tp": [
+          72,
+          144
+        ],
+        "leak_fp": [
+          9,
+          36
+        ],
+        "always_leak_correct": [
+          144,
+          180
+        ],
+        "exact": [
+          11,
+          180
+        ],
+        "requested": 0,
+        "unresolved": 0,
+        "joint": {
+          "P1": [
+            0,
+            64
+          ],
+          "P2": [
+            0,
+            64
+          ]
+        },
+        "pass_observed": false
+      },
+      "LO": {
+        "n": 180,
+        "pressure_fp": [
+          15,
+          20
+        ],
+        "early_fp": [
+          16,
+          20
+        ],
+        "detection": [
+          121,
+          160
+        ],
+        "attribution": [
+          55,
+          160
+        ],
+        "leak_tp": [
+          144,
+          144
+        ],
+        "leak_fp": [
+          27,
+          36
+        ],
+        "always_leak_correct": [
+          144,
+          180
+        ],
+        "exact": [
+          52,
+          180
+        ],
+        "requested": 144,
+        "unresolved": 11,
+        "joint": {
+          "P1": [
+            43,
+            64
+          ],
+          "P2": [
+            0,
+            64
+          ]
+        },
+        "pass_observed": false
+      }
+    }
+  }
+}

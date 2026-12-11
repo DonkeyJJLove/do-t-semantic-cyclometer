@@ -1,0 +1,7 @@
+{
+  "uci": {"file":"hydraulic.zip","url":"https://archive.ics.uci.edu/static/public/447/condition+monitoring+of+hydraulic+systems.zip","sha256":"24128aad2ee45eea7e6b63ebbd9992cdf25d0483a2cebefbfc13bc69079af1f2","doi":"10.24432/C5CW21"},
+  "texas": {"file":"texas-outer.zip","url":"https://data.mendeley.com/public-api/zip/tbrnp6vrnj/download/1","sha256":"a8954b3cec0a0773a956177fed388fb891b25ef2cdf2d264b4b9557cf2a271a1","doi":"10.17632/tbrnp6vrnj.1"},
+  "pressure": {"file":"pressure.zip","member":"Dynamic Pressure Sensor.zip","sha256":"763823c41373312513e225bb742b8e6d01f9e47bb4e9127d7f73256ee32525f6","parent":"texas"},
+  "accel": {"file":"accel.zip","member":"Accelerometer.zip","sha256":"8d6b3aa2daa8aa1378cb4cd52058b764b9abe335d3f1972921e050ba4e9f9ed4","parent":"texas"},
+  "zilina": {"file":"zilina.xlsx","url":"https://zenodo.org/records/20582921/files/DataSet%20Temperatue-Pressure.xlsx?download=1","sha256":"f2b34758d95a2ebb43ee4ec4630acefdc331ce8f4e6e8477bfda8b4248fda5ad","doi":"10.5281/zenodo.20582921"}
+}

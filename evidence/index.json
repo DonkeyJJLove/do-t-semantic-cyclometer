@@ -1,0 +1,14 @@
+{
+  "research_project":"DO-T",
+  "date":"2026-12-11",
+  "protocol_commit_external":"48114fbfb41276c9ca5404815c87ccfdf1f3fc21",
+  "source_registry":"external/inputs.json",
+  "stages":[
+    {"site":"UCI hydraulic rig","implementation":"cycle16/infer.py","freeze":"cycle16/results_C/freeze.json","receipt":"cycle16/results_C/receipt.json","predictions":"cycle16/results_C/predictions.csv.gz","truth":"cycle16/results_C/key.csv.gz","strata":"cycle16/results_C/strata.csv","primary_physical_cycles":419,"population":"development","interpretation":"observed gate passed on one bench"},
+    {"site":"Texas testbed","implementation":"external/texas.py","freeze":"evidence/texas/freeze.json","predictions":"evidence/texas/predictions.csv","truth":"evidence/texas/key.csv","scores":"evidence/texas/scores.json","primary_configurations":40,"interpretation":"cross-topology transfer gate failed"},
+    {"site":"University of Zilina","implementation":"external/zilina.py","scores":"evidence/zilina.json","gas_pairs":5,"interpretation":"physical consequence ordering only"}
+  ],
+  "sensor_fault_ground_truth":"digital gain intervention on measured signals; no independently calibrated physical sensor fault in this release",
+  "independent_hardware_sites":3,
+  "unseen_production_site_certification":false
+}
