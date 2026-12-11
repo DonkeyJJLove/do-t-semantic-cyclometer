@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this software and the original datasets used in your experiment."
+title: "DO-T: Cyklometr semantyczny. Rozpoznawanie błędu czujnika i przecieku"
+type: software
+authors:
+  - family-names: "Wieremiejczyk"
+    given-names: "Sebastian"
+version: "1.0.0"
+date-released: 2026-12-11
+repository-code: "https://github.com/DonkeyJJLove/do-t-semantic-cyclometer"
+keywords:
+  - sensor fault isolation
+  - hydraulic leakage
+  - conditional acquisition
+  - reproducibility

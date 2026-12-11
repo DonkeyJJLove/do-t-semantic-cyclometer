@@ -1,6 +1,7 @@
 {
   ".gitignore": "c95ffcd4fb80d93f984c2fcf889733e4da47ab923345c6c50b440383eec8b9e7",
-  "README.md": "c8c0f4a5046e7ffc889c8535d36df4ca6d16a75bcc44c9b21c907c87c90f6768",
+  "CITATION.cff": "4db8bd3830dc38bf1a85d58fc1121fbe2e1f9ca0a00d4136356b78baef4c8383",
+  "README.md": "df7fa58fe1212ee5267a70ecfeaf824ade29006bb13e8fa714630ad5d76f50a1",
   "cycle16/PROTOKOL.md": "993fe83389847cb048e465e11d6d57acdb8553164d63791beb9979630ad62bed",
   "cycle16/PROTOKOL_B.md": "2db56f92b3652c90d4b35f6415610c6db6b026e6d3e936d03a0e8f2e634cb9e1",
   "cycle16/PROTOKOL_C.md": "9c6431a65ae94e276d0abe1678944853dbe8e62ae6abe07b4db79e332d8856d6",
@@ -70,6 +71,7 @@
   "docs/protokol-zewnetrzny.md": "ba57b1b6b3cdb7cc98e3e7d67a87caebd655afd6e8ccf0ac07c492aea6d37882",
   "docs/zrodla.md": "77ec0e26079e6a860620d4f5d7b62595a4bed255ab175cdfa1f2709c54f75f19",
   "evidence/index.json": "cd3b3ade8dd7d921bc06fce769a022e4f71f974b18f40b8d3651c013696f52f2",
+  "evidence/reprodukcja-publiczna.json": "621b18bea91155f98dbc15ac59a110eb96819abffa6e3a36f6b669c385c82714",
   "evidence/texas/freeze.json": "0f86d522429e64691dd452e82750bfdf64ff5b87123179ecf6a2f3e745700c15",
   "evidence/texas/key.csv": "2457323b74634f055c67ceb5719f831345160d63f3cb7b7f74b7b15fffbd72ef",
   "evidence/texas/predictions.csv": "330de90be13437d4ff98fc11a85c8bce2fb21d33cc1e3ce2190b30938a304161",

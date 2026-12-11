@@ -32,6 +32,7 @@ Audyt zapisanych wyników trwa kilka sekund i nie wymaga pobierania danych. Peł
 - [Cykl 16 wraz z historycznymi alternatywami A, B i niepowodzeniami](cycle16/RAPORT.md)
 - [Protokoły, kod i rejestry cykli poprzedzających](history)
 - [Protokół zewnętrzny opublikowany przed oceną](https://github.com/DonkeyJJLove/do-t-semantic-cyclometer/commit/48114fbfb41276c9ca5404815c87ccfdf1f3fc21)
+- [Pokwitowanie pełnej reprodukcji z publicznego klonu](evidence/reprodukcja-publiczna.json)
 - [Indeks dowodów](evidence/index.json) · [rejestr źródeł i sum](external/inputs.json) · [atrybucja i cytowanie](docs/zrodla.md)
 - [Katalog badawczy Meta-BOM / Meta-SBOM](https://github.com/DonkeyJJLove/writeups/tree/master/badania/meta-bom)
 
