@@ -12,6 +12,14 @@ Czy obserwator potrafi wykryć przeciek, wskazać rozkalibrowany czujnik ciśnie
 
 Kalibrację PS1/P1 i PS2/P2 zmieniono cyfrowo na rzeczywistych nagraniach. Dowód działania dla fizycznie rozkalibrowanego przetwornika wymaga próby ze wzorcem. Test między topologiami korzysta z osobnych wag i kanałów. W oryginalnym UCI zarówno brak alarmu, jak i koszt drugiego pomiaru można sprawdzić na poziomie pojedynczego cyklu. 136 z 419 decyzji ciśnieniowych zakończyło się po 12 s, pozostałe 283 po 24 s.
 
+## Wspólna metodyka projektowania obserwowalności
+
+[Inżynieria predykcyjnej obserwowalności](https://github.com/DonkeyJJLove/writeups/tree/master/badania/predictive-observability) jest wspólną metodyką dla AI Observability Cyclometer, DO-T Log Observatory i DO-T Semantic Cyclometer. Prowadzi od pytań operacyjnych i brakujących rozróżnień, przez dobór pomiarów i budowę metastruktury, do porównania jakości oraz całkowitego kosztu obserwacji.
+
+Rolą tego repozytorium jest badanie relacji między pomiarami fizycznymi: rozpoznawania błędu czujnika, diagnozowania przecieku i warunkowego pozyskiwania drugiego okna pomiarowego. Doświadczenia dostarczają przykładów rozróżniania zmiany stanu instalacji od zmiany właściwości instrumentu oraz sprawdzania, czy reguła obserwacji zachowuje jakość po przeniesieniu na inne stanowisko.
+
+Wspólna metodyka wyznacza dalszy proces projektowania. Wyniki UCI, Teksasu i Żyliny zachowują odrębne zadania i granice interpretacji opisane w [łańcuchu dowodowym](docs/dowod.md). Własne zastosowanie rozpoczyna [protokół badania stanowiska](docs/badanie-wlasne.md), a wymagania porównania zewnętrznego opisuje [protokół opublikowany przed oceną](docs/protokol-zewnetrzny.md).
+
 ## Odtworzenie
 
 ```bash
