@@ -20,6 +20,8 @@ Rolą tego repozytorium jest badanie relacji między pomiarami fizycznymi: rozpo
 
 Wspólna metodyka wyznacza dalszy proces projektowania. Wyniki UCI, Teksasu i Żyliny zachowują odrębne zadania i granice interpretacji opisane w [łańcuchu dowodowym](docs/dowod.md). Własne zastosowanie rozpoczyna [protokół badania stanowiska](docs/badanie-wlasne.md), a wymagania porównania zewnętrznego opisuje [protokół opublikowany przed oceną](docs/protokol-zewnetrzny.md).
 
+**Powrót sygnału a powrót sprawności.** W [przykładzie MOON ŁOŚ 16.0.3 DEV](https://github.com/DonkeyJJLove/writeups/blob/6aa64144911dbd9f4137e67bf0a5edaaf8ccc875/badania/predictive-observability/MOON-LOS-16.0.3-DEV.md) trzy kolejne pełne odczyty z odstępami do 90 sekund potwierdzają wznowienie obserwacji. W eksperymencie z czujnikiem ciśnienia seria ponownie dostępnych próbek wciąż może zawierać ten sam błąd kalibracji. Aby go ocenić, porównaj pomiar z niezależnym odniesieniem. Długość serii i dopuszczalne odstępy ustal dla badanego przyrządu. Próg z dzienników Windows obowiązuje wyłącznie w tamtym przykładzie.
+
 ## Odtworzenie
 
 ```bash
