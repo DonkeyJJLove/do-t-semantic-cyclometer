@@ -47,3 +47,7 @@ Audyt zapisanych wyników trwa kilka sekund i nie wymaga pobierania danych. Peł
 - [Katalog badawczy Meta-BOM / Meta-SBOM](https://github.com/DonkeyJJLove/writeups/tree/master/badania/meta-bom)
 
 **English abstract.** DO-T uses relationships between measurements to attribute a pressure-sensor gain error and diagnose leakage. A second acquisition window is requested only when the initial pressure decision needs confirmation. Archived UCI trials support this design on one development bench. A preregistered adaptation to an independent water network failed its 3% false-alarm target under cross-topology testing. Another experiment verified persistence of pressure-drop ordering across five gas pairs. Code, sealed predictions, scoring keys and failed trials are available for inspection and replay.
+
+## R20 i obserwowalność przez człowieka
+
+Wyniki R20 dotyczą planowania obserwacji w syntetycznych rodzinach; nie zmieniają wyników pomiarów fizycznych tego repozytorium i nie dowodzą transferu przyczynowego między domenami. Nowy kierunek wymaga wyemitowania zrozumiałego śladu pracy algorytmu: odczytanych dowodów, luk, pozostałych hipotez, uzasadnienia kolejnego pomiaru i potwierdzonego skutku. Zrozumiałość operatora nie została jeszcze zmierzona. [R20: wynik kwalifikacji i granice dowodu](https://github.com/DonkeyJJLove/writeups/blob/master/badania/predictive-observability/R20-wyniki-i-koncepcja-kontroli-czlowieka.md).
