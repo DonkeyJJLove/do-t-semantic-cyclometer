@@ -22,6 +22,8 @@ Wspólna metodyka wyznacza dalszy proces projektowania. Wyniki UCI, Teksasu i Ż
 
 **Powrót sygnału a powrót sprawności.** W [przykładzie MOON ŁOŚ 16.0.3 DEV](https://github.com/DonkeyJJLove/writeups/blob/6aa64144911dbd9f4137e67bf0a5edaaf8ccc875/badania/predictive-observability/MOON-LOS-16.0.3-DEV.md) trzy kolejne pełne odczyty z odstępami do 90 sekund potwierdzają wznowienie obserwacji. W eksperymencie z czujnikiem ciśnienia seria ponownie dostępnych próbek wciąż może zawierać ten sam błąd kalibracji. Aby go ocenić, porównaj pomiar z niezależnym odniesieniem. Długość serii i dopuszczalne odstępy ustal dla badanego przyrządu. Próg z dzienników Windows obowiązuje wyłącznie w tamtym przykładzie.
 
+W [MOON ŁOŚ 16.0.10 DEV](https://github.com/DonkeyJJLove/moon-los/blob/0dcddd6aef9314f5cd8d6b7719ba2f0c307c00c5/R27-RELEASE-16.0.10-DEV.md) zmiana generacji obserwatora unieważnia ramkę rekonstrukcji. W ćwiczeniu z czujnikiem sprawdź ten warunek po ponownej kalibracji, nawet jeżeli odczyt liczbowy się powtórzył.
+
 ## Odtworzenie
 
 ```bash
